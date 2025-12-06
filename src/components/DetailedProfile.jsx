@@ -13,7 +13,8 @@ const DetailedProfile = ({ user, repoData = [] }) => {
     <div className="detailed-profile-container">
       <div className="repos-container">
         <h3>All Repositories</h3>
-        {Array.isArray(repoData) && repoData.map((currentRepo) => (
+        
+        {repoData.length === 0 ? <p style={{textAlign: "center"}}>This user has no public repositories !!</p> : Array.isArray(repoData) && repoData.map((currentRepo) => (
           <a key={currentRepo.id} href={currentRepo.html_url} target="_blank" rel="noopener noreferrer" className="repo-card">
             <div className="repo-header">
               <h4>{currentRepo.name}</h4>
