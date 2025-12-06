@@ -1,0 +1,224 @@
+.container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2rem;
+}
+
+.search-form {
+  display: flex;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 40rem;
+  margin-bottom: 2rem;
+}
+
+input[type="text"].search-box {
+  appearance: none;
+  border: none;
+  outline: none;
+  flex-grow: 1;
+  border-bottom: 0.2em solid #020d35;
+  background: rgba(255, 255, 255, 0.986);
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px,
+    rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+  border-radius: 0.2em 0.2em 0 0;
+  padding: 0.8em;
+  font-size: 1.6rem;
+  color: #000000;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"].search-box:focus {
+  border-bottom-color: #e91e63;
+}
+
+.search-button {
+  border: none;
+  outline: none;
+  background-color: #020d35;
+  color: #fff;
+  padding: 0.8em 1.5em;
+  font-size: 1.6rem;
+  border-radius: 0.2em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-button:hover {
+  background-color: #e91e63;
+}
+
+.search-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.profileCard {
+  width: 100%;
+  max-width: 40rem;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px,
+    rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+  background-color: #fff;
+  border-radius: 0.8rem;
+  padding: 1.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  color: #333;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid #020d35;
+}
+
+.profile-info h2 {
+  margin: 0;
+  font-size: 2.2rem;
+  color: #020d35;
+}
+
+.profile-info .username {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #555;
+}
+
+.location {
+  margin: 4px 0 0;
+  font-size: 1.2rem;
+  color: #777;
+}
+
+.bio {
+  font-size: 1.4rem;
+  line-height: 1.5;
+  color: #666;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  background-color: rgba(2, 13, 53, 0.05);
+  padding: 1rem;
+  border-radius: 0.4rem;
+  text-align: center;
+}
+
+.stats div p {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin: 0;
+  color: #020d35;
+}
+
+.stats div span {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.view-profile-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 1rem;
+  background-color: #e91e63;
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.6rem;
+  font-weight: bold;
+  border-radius: 0.4rem;
+  transition: background-color 0.3s ease;
+}
+
+.view-profile-btn:hover {
+  background-color: #c2185b;
+}
+
+.error-message {
+  color: #d32f2f;
+  background-color: #ffcdd2;
+  padding: 1rem;
+  border-radius: 0.4rem;
+}
+
+
+.search-results-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 1rem;
+  width: 100%;
+}
+
+.search-result-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 0.6rem;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px,
+    rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: center;
+}
+
+.search-result-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.search-result-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 1rem;
+    gap: 1.5rem;
+  }
+
+  .search-form {
+    flex-direction: column;
+    margin-bottom: 1rem;
+  }
+
+  input[type="text"].search-box,
+  .search-button {
+    font-size: 1.4rem;
+  }
+
+  .profileCard {
+    padding: 1rem;
+  }
+
+  .profile-info h2 {
+    font-size: 1.8rem;
+  }
+
+  .avatar {
+    width: 60px;
+    height: 60px;
+  }
+
+    .search-results-container {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  }
+}

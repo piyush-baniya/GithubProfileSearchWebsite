@@ -1,0 +1,164 @@
+.detailed-profile-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem; 
+}
+
+.detail-item {
+  font-size: 1.2rem;
+  color: #555;
+  margin: 4px 0 0;
+}
+
+.profileCard.detailed-view {
+  max-width: 100%; 
+}
+
+.detailed-stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 1rem 0;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+  margin: 1rem 0;
+}
+
+.detailed-stats a {
+  text-decoration: none;
+  color: #555;
+  font-size: 1.4rem;
+  transition: color 0.2s ease;
+}
+
+.detailed-stats a:hover {
+  color: #e91e63;
+}
+
+.detailed-stats a strong {
+  display: block;
+  font-size: 1.8rem;
+  color: #020d35;
+}
+
+.additional-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  font-size: 1.4rem;
+}
+
+.additional-details a {
+  color: #020d35;
+  text-decoration: none;
+}
+
+.repos-container {
+  width: 100%;
+}
+
+.repos-container h3 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  color: #020d35;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 0.5rem;
+}
+
+.repo-card {
+  display: block;
+  background-color: #f9f9f9;
+  padding: 1.2rem;
+  border-radius: 0.6rem;
+  margin-bottom: 1rem;
+  border: 1px solid #eee;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.repo-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.repo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.repo-header h4 {
+  margin: 0;
+  font-size: 1.6rem;
+  color: #e91e63;
+}
+
+.repo-language {
+  background-color: #e91e63;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+}
+
+.repo-stats {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.repo-stats span {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.repo-stats .octicon {
+  fill: #555;
+}
+
+.repo-description {
+  font-size: 1.3rem;
+  color: #666;
+  margin: 0;
+}
+
+.repo-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  color: #888;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 480px) {
+  .repos-container {
+    padding: 1rem;
+  }
+
+  .repo-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .repo-header h4 {
+    font-size: 1.5rem;
+  }
+
+  .detailed-stats {
+    font-size: 1.2rem;
+  }
+
+  .repo-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
